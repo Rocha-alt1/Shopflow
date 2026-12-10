@@ -1,5 +1,6 @@
 import pandas as pd
 
+
 def build_features(df, prediction_date):
 
     date = pd.to_datetime(prediction_date) # just making sure we dont have a problem with the input 

@@ -32,7 +32,7 @@ def main():
     
     model = train(train_df)
     
-    label, prob = predict(model, val_df)
+    _label, prob = predict(model, val_df)
     print(roc_auc_score(val_df["target"], prob))
 
     joblib.dump(model, "model.joblib")
