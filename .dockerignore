@@ -1,0 +1,11 @@
+**/__pycache__
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.git
+
+# Trained models
+*.joblib
+tests/
+notebook/
+README.md
